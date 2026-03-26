@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Group Registration - Holi Pass</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: pink;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .form-box {
+            width: 500px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #ff4081;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 10px;
+        }
+
+        .btn {
+            background: #ff4081;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        .member {
+            margin-top: 10px;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-box">
+    <h2> 🎉Group of 5 Holi Registration🎊 </h2>
+
+    <form action="ticket.html">
+
+        <!-- MEMBER 1 -->
+        <div class="member">
+            <h3>Member 1</h3>
+            Name: <input type="text" name="name1" required>
+            Age: <input type="number" name="age1" min="18" max="50" required>
+            Contact: <input type="tel" name="contact1" required>
+            </div>
+
+        <!-- MEMBER 2 -->
+        <div class="member">
+            <h3>Member 2</h3>
+            Name: <input type="text" name="name2" required>
+            Age: <input type="number" name="age2" min="18" max="50" required>
+            Contact: <input type="tel" name="contact2" required
+        </div>
+
+        <!-- MEMBER 3 -->
+        <div class="member">
+            <h3>Member 3</h3>
+            Name: <input type="text" name="name3" required>
+            Age: <input type="number" name="age3" min="18" max="50" required>
+            Contact: <input type="tel" name="contact3" required>
+        </div>
+
+        <!-- MEMBER 4 -->
+        <div class="member">
+            <h3>Member 4</h3>
+            Name: <input type="text" name="name4" required>
+            Age: <input type="number" name="age4" min="18" max="50" required>
+            Contact: <input type="tel" name="contact4" required>
+        </div>
+
+        <!-- MEMBER 5 -->
+        <div class="member">
+            <h3>Member 5</h3>
+            Name: <input type="text" name="name5" required>
+            Age: <input type="number" name="age5" min="18" max="50" required>
+            Contact: <input type="tel" name="contact5" required>
+            </div>
+
+        <!-- COMMON DETAILS -->
+        <h3>Group Details</h3>
+
+        Select Activity:
+        <select name="activity" required>
+            <option value="">--Choose--</option>
+            <option>Holi Play Only🎨(rs.2500)</option>
+            <option>Holi & DJ🎧(rs.2900)</option>
+            <option>Holi & Food🍔🥂(rs.3700)</option>
+            <option>All Access Pass🌸(rs.4500)</option>
+        </select>
+
+        <button type="submit" class="btn"> 🎟Book Group Pass</button>
+
+    </form>
+</div>
+
+</body>
+</html>

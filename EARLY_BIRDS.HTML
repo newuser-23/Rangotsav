@@ -1,0 +1,99 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Early Bird Registration</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: pink;
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .box {
+            width: 400px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #ff4081;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 10px;
+        }
+
+        .offer {
+            background: #98d2d6;
+            color: black;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            background: #ff4081;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+        }
+    </style>
+
+    <script>
+        function setDate() {
+            var today = new Date().toISOString().split('T')[0];
+            document.getElementById("date").value = today;
+        }
+    </script>
+
+</head>
+
+<body onload="setDate()">
+
+<div class="box">
+
+    <h2>🎉 Early Bird Registration 🎊</h2><div class="offer">
+       🍁 You got 20% OFF 🪻
+    </div>
+
+    <form action="Ticket.html">
+
+        <label>Name:</label>
+        <input type="text" required>
+
+        <label>Age:</label>
+        <input type="number" min="18" max="50" required>
+
+        <label>Contact No:</label>
+        <input type="tel" required>
+
+        <label>Select Activity:</label>
+        <select required>
+            <option value="">--Choose--</option>
+            <option>Holi Play Only🎨 (rs.300)</option>
+            <option>Holi & DJ🎧 (rs.420)</option>
+            <option>Holi & Food🍔🥂 (rs.580)</option>
+            <option>All Access🌸 (rs.690)</option>
+        </select>
+
+        <label>Booking Date:</label>
+        <input type="date" id="date" readonly>
+        
+        <a href="Ticket.html">
+        <button class="btn">🎟 Book Now</button>
+         </a>
+    </form>
+
+</div>
+
+</body>
+</html>
